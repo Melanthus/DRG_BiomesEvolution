@@ -54,3 +54,15 @@ Update [152]:
 
 - added Features to Slime Bulks
 - added new Electric Praets in Crystal Caves/Dense Biozone
+
+Update [153]:
+
+- added custom Mother of Thousands in Fungus/Hollow/Azure
+
+Update [154]:
+
+- removed Speed Multiplier from Grunts [Evo]
+- added custom Core Stone Event 
+	-> adjusted spawn spread, health and timer
+- removed 2nd Phase from bulks
+- increased DMG Multiplier on arba dreads: 5 -> 8

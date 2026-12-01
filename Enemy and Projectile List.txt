@@ -34,6 +34,7 @@ Praetorian:
 Bulk Detonator:
 	ED_Biomes_Spider_ExploderTank_Slime		
 	ED_Biomes_Spider_ExploderTank_Mother		[WIP]
+	ENE_Biomes_Spider_ExploderTank_EliteNoCarve
 
 Menace:
 	ED_Biomes_Spider_RapidShooter_Electric
@@ -62,7 +63,7 @@ Korlok:
 Barrage Infector:
 
 	ED_Biomes_BarrageInfector_Fire
-	ED_Biomes_BarrageInfector_Skull
+	ED_Biomes_BarrageInfector_Skull			[WIP]
 
 Spitballer:
 	ED_Biomes_ShootingPlant_Electric

@@ -1,78 +1,75 @@
 {
 	"Name": "Biomes Evolution",
 	"Description": "
-	 ____________________________________________________________________________________________
-	|                                                                                            |
-	|                                A Biome Specific Difficulty                                 |
-	|                                        By Xanthus                                          |
-	|                                     - Version b151 -                                       |
-	|____________________________________________________________________________________________|
-	|                                                                                            |
-	|                                Weapon Damage Scaling [%]:                                  |
-	|____________________________________________________________________________________________|
-	|         |            |            |            |            |            |                 |
-	|         |    Azure   |   Crystal  |    Dense   |   Fungus   |  Glacial   |    Hollow       |
-	|         |    Weald   |    Caves   |   Biozone  |    Bogs    |   Strata   |    Bough        |
-	|_________|____________|____________|____________|____________|____________|_________________|
-	|  Cold:  |    - 20    |    ----    |    ----    |    ----    |    - 70    |    - 20         |
-	|  Corr:  |    + 10    |    + 10    |    + 10    |    - 20    |    + 10    |    + 10         |
-	|  Elec:  |    - 20    |    - 70    |    - 70    |    ----    |    ----    |    ----         |
-	|  Expl:  |    - 20    |    + 10    |    ----    |    - 20    |    + 10    |    - 20         |
-	|  Fire:  |    + 10    |    ----    |    - 20    |    + 10    |    - 20    |    + 10         |
-	|  Kine:  |    + 10    |    - 20    |    + 10    |    + 10    |    - 20    |    ----         |
-	|  Phys:  |    ----    |    + 10    |    ----    |    ----    |    ----    |    ----         |
-	|  Pier:  |    ----    |    - 20    |    ----    |    ----    |    ----    |    ----         |
-	|  Pois:  |    ----    |    ----    |    ----    |    -100    |    ----    |    -100         |
-	|  Radi:  |    ----    |    ----    |    ----    |    ----    |    ----    |    ----         |
-	|  Temp:  |            |            |            |            |    Fire    |                 |
-	|_________|____________|____________|____________|____________|____________|_________________|
-	|         |            |            |Radioactive |            |            |                 |
-	|         |    Magma   |  Ossuary/  | Exclusion  |   Salt     |Sandblasted |  Sabotage       |
-	|         |    Caves   |  Shallow   |   Zone     |   Caves    | Corridors  |                 |
-	|_________|____________|____________|____________|____________|____________|_________________|
-	|  Cold:  |    - 20    |    ----    |    + 10    |    ----    |    + 10    |    ----         |
-	|  Corr:  |    ----    |    + 10    |    - 20    |    ----    |    ----    |    ----         |
-	|  Elec:  |    ----    |    ----    |    + 10    |    ----    |    ----    |    + 10         |
-	|  Expl:  |    + 10    |    + 10    |    ----    |    + 10    |    + 10    |    ----         |
-	|  Fire:  |    - 70    |    - 20    |    - 20    |    - 20    |    - 20    |    - 20         |
-	|  Kine:  |    - 20    |    - 20    |    ----    |    - 20    |    - 20    |    ----         |
-	|  Phys:  |    + 10    |    ----    |    ----    |    + 10    |    ----    |    ----         |
-	|  Pier:  |    - 20    |    ----    |    ----    |    - 20    |    - 20    |    ----         |
-	|  Pois:  |    ----    |    ----    |    ----    |    ----    |    ----    |    -100         |
-	|  Radi:  |    ----    |    ----    |    -100    |    ----    |    ----    |    ----         |
-	|  Temp:  |    Cold    |            |            |            |            |    Fire         |
-	|_________|____________|____________|____________|____________|____________|_________________|
-	|                      |                                                                     |
-	|  Base Difficulty:    |  Description:                                                       |
-	|                      |                                                                     |
-	|     Hazard 4x2       |             --- Scaled Hazards ---                                  |
-	|     Hazard 5x2       |                                                                     |
-	|     Hazard 6x2       |  - Scaled Difficulty Settings                                       |
-	|     Hazard 7x2       |  - x2 amount of enemies                                             |
-	|     Hazard 8x2       |                                                                     |
-	|     Hazard 9x2       |                                                                     |
-	|                      |                                                                     |
-	|                      |                                                                     |
-	|                      |             --- Evolution Edition ---                               |
-	|                      |  - stronger, bigger and faster enemy variants                       |
-	|                      |  - 3x amount of enemies                                             |
-	|                      |  - intense extra waves                                              |
-	|                      |  - bigger swarms during defend (uplink/refuel), eggs and            |
-	|                      |    drillevator                                                      |
-	|                      |  - grunts on steroids                                               |
-	|                      |  - Enemies have 15% less health                                     |
-	|                      |                                                                     |
-	|______________________|_____________________________________________________________________|
-	|                                                                                            |
-	|  To select the difficulty / turn Resistances / Evolution Version on or off:                |
-	|                                                                                            |
-	|    -> BaseDifficultySelection -> 'Value' -> Type in Difficulty from the List above         |
-	|                                             'Hazard #x2'                                   |
-	|                                                                                            |
-	|    -> Evolution_Switch        -> 'Value' -> type in 'on' or 'off'                          |
-	|                                                                                            |
-	|    -> Resistance_Switch       -> 'Value' -> type in 'on' or 'off'                          |
-	|____________________________________________________________________________________________|
+	________________________________________________________________________________________
+	|                                                                                       |
+	|                                A Biome Specific Difficulty                            |
+	|                                        By Xanthus                                     |
+	|                                     - Version b154 -                                  |
+	|_______________________________________________________________________________________|
+	|                                                                                       |
+	|                                Weapon Damage Scaling [%]:                             |
+	|_______________________________________________________________________________________|
+	|         |            |            |            |            |            |            |
+	|         |    Azure   |   Crystal  |    Dense   |   Fungus   |  Glacial   |    Hollow  |
+	|         |    Weald   |    Caves   |   Biozone  |    Bogs    |   Strata   |    Bough   |
+	|_________|____________|____________|____________|____________|____________|____________|
+	|  Cold:  |    - 20    |    ----    |    ----    |    ----    |    - 70    |    - 20    |
+	|  Corr:  |    + 10    |    + 10    |    + 10    |    - 20    |    + 10    |    + 10    |
+	|  Elec:  |    - 20    |    - 70    |    - 70    |    ----    |    ----    |    ----    |
+	|  Expl:  |    - 20    |    + 10    |    ----    |    - 20    |    + 10    |    - 20    |
+	|  Fire:  |    + 10    |    ----    |    - 20    |    + 10    |    - 20    |    + 10    |
+	|  Kine:  |    + 10    |    - 20    |    + 10    |    + 10    |    - 20    |    ----    |
+	|  Phys:  |    ----    |    + 10    |    ----    |    ----    |    ----    |    ----    |
+	|  Pier:  |    ----    |    - 20    |    ----    |    ----    |    ----    |    ----    |
+	|  Pois:  |    ----    |    ----    |    ----    |    -100    |    ----    |    -100    |
+	|  Radi:  |    ----    |    ----    |    ----    |    ----    |    ----    |    ----    |
+	|  Temp:  |            |            |            |            |    Fire    |            |
+	|_________|____________|____________|____________|____________|____________|____________|
+	|         |            |  Ossuary   |Radioactive |            |            |            |
+	|         |    Magma   |  Depths/   | Exclusion  |   Salt     |Sandblasted |  Sabotage  |
+	|         |    Caves   |  Shallow   |   Zone     |   Caves    | Corridors  |            |
+	|_________|____________|____________|____________|____________|____________|____________|
+	|  Cold:  |    - 20    |    ----    |    + 10    |    ----    |    + 10    |    ----    |
+	|  Corr:  |    ----    |    + 10    |    - 20    |    ----    |    ----    |    ----    |
+	|  Elec:  |    ----    |    ----    |    + 10    |    ----    |    ----    |    + 10    |
+	|  Expl:  |    + 10    |    + 10    |    ----    |    + 10    |    + 10    |    ----    |
+	|  Fire:  |    - 70    |    - 20    |    - 20    |    - 20    |    - 20    |    - 20    |
+	|  Kine:  |    - 20    |    - 20    |    ----    |    - 20    |    - 20    |    ----    |
+	|  Phys:  |    + 10    |    ----    |    ----    |    + 10    |    ----    |    ----    |
+	|  Pier:  |    - 20    |    ----    |    ----    |    - 20    |    - 20    |    ----    |
+	|  Pois:  |    ----    |    ----    |    ----    |    ----    |    ----    |    -100    |
+	|  Radi:  |    ----    |    ----    |    -100    |    ----    |    ----    |    ----    |
+	|  Temp:  |    Cold    |            |            |            |            |    Fire    |
+	|_________|____________|____________|____________|____________|____________|____________|
+	|                      |                                                                |
+	|  Base Difficulty:    |  Description:                                                  |
+	|                      |                                                                |
+	|     Hazard 4x2       |             --- Scaled Hazards ---                             |
+	|     Hazard 5x2       |                                                                |
+	|     Hazard 6x2       |  - Scaled Difficulty Settings                                  |
+	|     Hazard 7x2       |  - x2 amount of enemies                                        |
+	|     Hazard 8x2       |                                                                |
+	|     Hazard 9x2       |                                                                |
+	|                      |             --- Evolution Edition ---                          |
+	|                      |  - Stronger, bigger and faster enemy variants                  |
+	|                      |  - 3x amount of enemies                                        |
+	|                      |  - intense extra waves                                         |
+	|                      |  - Bigger swarms during defend (uplink/refuel), eggs and       |
+	|                      |    drillevator                                                 |
+	|                      |  - Enemies have 15% less health                                |
+	|                      |                                                                |
+	|______________________|________________________________________________________________|
+	|                                                                                       |
+	|  To select the difficulty / turn Resistances / Evolution Version on or off:           |
+	|                                                                                       |
+	|    -> BaseDifficultySelection -> 'Value' -> Type in Difficulty from the List above    |
+	|                                             'Hazard #x2'                              |
+	|                                                                                       |
+	|    -> Evolution_Switch        -> 'Value' -> type in 'on' or 'off'                     |
+	|                                                                                       |
+	|    -> Resistance_Switch       -> 'Value' -> type in 'on' or 'off'                     |
+	|_______________________________________________________________________________________|
 	            |    |
 	            |    |
 	            |    |
@@ -272,6 +269,10 @@
 				"On": 0.2
 			}
 		},		
+		"DamageMultiplier_ArbaDread": {
+			"Type": "Float",
+			"Value": 8
+		},			
 		"DifficultyRating_Bulk": {
 			"Type": "Float",
 			"Value": {				
@@ -346,7 +347,7 @@
 					"On": 1.5
 				}					
 			}
-		},		
+		},			
 		"Pools_ByBiome_Bulks": {
 			"Type": "Strings",
 			"Value": {
@@ -1382,7 +1383,7 @@
 							"ED_Spider_Stalker",
 							"ED_Spider_Stinger",
 							"ED_Spider_Tank_Amber_Mini",
-							"ED_Spider_Tank_Electro",
+							"ED_Biomes_Spider_Tank_Electric",
 							"ED_Spider_Exploder_Electrical",
 							"ED_Spider_Swarmer",
 							"ED_Woodlouse_Electric",
@@ -1409,6 +1410,7 @@
 							"ED_Spider_Shooter_Cactus",
 							"ED_Spider_Stalker",
 							"ED_Spider_Stinger",
+							"ED_Biomes_Spider_Tank_Electric",
 							"ED_Shark_Small",
 							"ED_Woodlouse_Electric",
 							{
@@ -2002,88 +2004,6 @@
 					"M_Anniversary_Frills"
 				]
 			},
-			"Movement": {
-				"AlignDirectionSpeed": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"AlignToTargetMinRequiredAngle": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"FleeSpeedBoostMultiplier": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.5
-				},
-				"MaxAcceleration": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MaxBrakingDeceleration": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MaxPawnSpeed": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.15
-				},
-				"MaxSlowdownAngle": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MaxStrafeDistance": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MinSlowdownAngle": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"StrafeSpeed": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				}
-			},
 			"SpawnAmountModifier": {
 				"Mutate": "ByBiome",
 				"Default": 1,
@@ -2203,88 +2123,6 @@
 					"M_Spider_Grunt_Armor_Generic"
 				]
 			},
-			"Movement": {
-				"AlignDirectionSpeed": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"AlignToTargetMinRequiredAngle": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"FleeSpeedBoostMultiplier": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.5
-				},
-				"MaxAcceleration": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MaxBrakingDeceleration": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "BaseDifficultySelection"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MaxPawnSpeed": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.25
-				},
-				"MaxSlowdownAngle": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MaxStrafeDistance": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MinSlowdownAngle": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"StrafeSpeed": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "BaseDifficultySelection"
-					},
-					"Default": 1,
-					"On": 1.1
-				}
-			},
 			"Resistances": {
 				"ColdDamageMultiplier": {
 					"Var": "Resistance_Cold"
@@ -2402,88 +2240,6 @@
 					"M_Anniversary_Frills",
 					"M_Anniversary_Frills"
 				]
-			},
-			"Movement": {
-				"AlignDirectionSpeed": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"AlignToTargetMinRequiredAngle": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"FleeSpeedBoostMultiplier": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.5
-				},
-				"MaxAcceleration": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MaxBrakingDeceleration": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MaxPawnSpeed": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.05
-				},
-				"MaxSlowdownAngle": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MaxStrafeDistance": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"MinSlowdownAngle": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "Evolution_Switch"
-					},
-					"Default": 1,
-					"On": 1.1
-				},
-				"StrafeSpeed": {
-					"Mutate": "Select",
-					"Select": {
-						"Var": "BaseDifficultySelection"
-					},
-					"Default": 1,
-					"On": 1.1
-				}
 			},
 			"Resistances": {
 				"ColdDamageMultiplier": {
@@ -3429,7 +3185,9 @@
 				"Var": "Rarity_Dreads"
 			},
 			"Resistances": {
-				"DamageMultiplier": 5,
+				"DamageMultiplier": {
+					"Var": "DamageMultiplier_ArbaDread"
+				},
 				"PoisonDamageMultiplier": 0
 			},
 			"Scale": 0.75,
@@ -3549,22 +3307,11 @@
 			],			
 			"MaxSpawnCount": 1,
 			"MinSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},
 			"Rarity": 20,
 			"Resistances": {
-				"DamageMultiplier": {
-					"Var": "Bulk2ndPhase_Resistance"
-				},
 				"PoisonDamageMultiplier": {
 					"Var": "Resistance_Poison"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
 			},
 			"Spawner": {
 				"ED": "ED_Sabo_Reward",
@@ -4057,8 +3804,7 @@
 					"Var": "Resistance_Radiation"
 				}
 			},
-			"SpawnAmountModifier": 0.5,
-			"TimeDilation": 0.3
+			"SpawnAmountModifier": 0.5
 		},		
 		
 		"ED_Bomber": {
@@ -4494,11 +4240,6 @@
 					"Var": "Temperature_FreezeDie"
 				}
 			}			
-		},
-		"ED_Bomber_Invisible": {
-			"Base": "ED_Bomber",
-			"ShowHealthBar": false,
-			"Scale": 0
 		},
 		"ED_Bomber_Radioactive": {
 			"AttackDamageMultiplier": 0.5,
@@ -5479,31 +5220,7 @@
 			"SpawnAmountModifier": 0.5
 		},
 		
-		"ED_Crawler": {
-			"Heal": {
-				"Mutate": "IfFloat",
-				"Value": {
-					"Mutate": "EnemyCount",
-					"ED": "ED_Crawler_Spawner"
-				},
-				">=": 1,
-				"Then": 0,
-				"Else": -1000
-			},
-			"Materials": [
-				"M_Plague_Projectile_Wobble",
-				"M_Plague_Meteor_Cracks",
-				"M_Plague_Glow_Impact",
-				"",
-				"",
-				"",
-				"",
-				"M_Plague_Carver_01"
-			],			
-			"UsesSpawnEffects": false
-		},
-		"ED_Crawler_Spawner": {
-			"Base": "ED_FlyingSmartRock",
+		"ED_Biomes_CoreContact": {
 			"DifficultyRating": 100,
 			"DisplayName": "Core Contact",
 			"DropResource": {
@@ -5512,20 +5229,6 @@
 				"Amount": 25
 			},
 			"Heal": -5,
-			"HealthRaw": {
-				"Mutate": "ByPlayerCount",
-				"Values": [
-					700,
-					900,
-					1250,
-					1500
-				]
-			},
-			"IsBossFight": true,
-			"Materials": [
-				"M_Drone_Lens02",
-				"M_CoreGem_Rock_Particles"
-			],
 			"MaxSpawnCount": 1,
 			"MinSpawnCount": 1,
 			"Outline": {
@@ -5534,31 +5237,22 @@
 			},
 			"Rarity": {
 				"Mutate": "EnemyCooldown",
-				"ED": "ED_Crawler_Spawner",
-				"CooldownTime": 240,
+				"ED": "ED_Biomes_CoreContact",
+				"CooldownTime": 600,
 				"ValueDuringCooldown": 1000,
 				"DefaultValue": 18
 			},
-			"Scale": 2,
 			"Significance": "Critical",
 			"SpawnAmountModifier": 0.5,
-			"Spawner": {
-				"ED": "ED_Crawler",
-				"IntervalSpawnCount": 3,
-				"Interval": 10,
-				"OnDeathCount": 0,
-				"MaxSpawns": 15,
-				"OnDeathKillSpawns": true
-			},
 			"SpawnSpread": {
 				"Mutate": "Multiply",
 				"A": {
 					"Mutate": "ByPlayerCount",
 					"Values": [
-						750,
-						900,
-						1150,
-						1500
+						1500,
+						1800,
+						2300,
+						3000
 					]
 				},
 				"B": {
@@ -7879,7 +7573,9 @@
 				"CorrosiveDamageMultiplier": {
 					"Var": "Resistance_Corrosive"
 				},
-				"DamageMultiplier": 5,
+				"DamageMultiplier": {
+					"Var": "DamageMultiplier_ArbaDread"
+				},
 				"ElectricDamageMultiplier": {
 					"Var": "Resistance_Electric"
 				},
@@ -7932,7 +7628,9 @@
 				"CorrosiveDamageMultiplier": {
 					"Var": "Resistance_Corrosive"
 				},
-				"DamageMultiplier": 5,
+				"DamageMultiplier": {
+					"Var": "DamageMultiplier_ArbaDread"
+				},
 				"ElectricDamageMultiplier": {
 					"Var": "Resistance_Electric"
 				},
@@ -8024,7 +7722,9 @@
 				"CorrosiveDamageMultiplier": {
 					"Var": "Resistance_Corrosive"
 				},
-				"DamageMultiplier": 5,
+				"DamageMultiplier": {
+					"Var": "DamageMultiplier_ArbaDread"
+				},
 				"ElectricDamageMultiplier": {
 					"Var": "Resistance_Electric"
 				},
@@ -8096,7 +7796,9 @@
 				"CorrosiveDamageMultiplier": {
 					"Var": "Resistance_Corrosive"
 				},
-				"DamageMultiplier": 5,
+				"DamageMultiplier": {
+					"Var": "DamageMultiplier_ArbaDread"
+				},
 				"ElectricDamageMultiplier": {
 					"Var": "Resistance_Electric"
 				},
@@ -8157,7 +7859,9 @@
 				"CorrosiveDamageMultiplier": {
 					"Var": "Resistance_Corrosive"
 				},
-				"DamageMultiplier": 5,
+				"DamageMultiplier": {
+					"Var": "DamageMultiplier_ArbaDread"
+				},
 				"ElectricDamageMultiplier": {
 					"Var": "Resistance_Electric"
 				},
@@ -8240,7 +7944,9 @@
 				"CorrosiveDamageMultiplier": {
 					"Var": "Resistance_Corrosive"
 				},
-				"DamageMultiplier": 5,
+				"DamageMultiplier": {
+					"Var": "DamageMultiplier_ArbaDread"
+				},
 				"ElectricDamageMultiplier": {
 					"Var": "Resistance_Electric"
 				},
@@ -8301,7 +8007,9 @@
 				"CorrosiveDamageMultiplier": {
 					"Var": "Resistance_Corrosive"
 				},
-				"DamageMultiplier": 5,
+				"DamageMultiplier": {
+					"Var": "DamageMultiplier_ArbaDread"
+				},
 				"ElectricDamageMultiplier": {
 					"Var": "Resistance_Electric"
 				},
@@ -8442,7 +8150,9 @@
 				"CorrosiveDamageMultiplier": {
 					"Var": "Resistance_Corrosive"
 				},
-				"DamageMultiplier": 5,
+				"DamageMultiplier": {
+					"Var": "DamageMultiplier_ArbaDread"
+				},
 				"ElectricDamageMultiplier": {
 					"Var": "Resistance_Electric"
 				},
@@ -8927,6 +8637,10 @@
 				"Bool:ExplodeOnDeath": false
 			},
 			"HealthRaw": 12,			
+			"Materials": [
+				"M_Spider_Lobber_GlowBubbles",
+				"M_Biome_MagmaCaves_Rock01"			
+			],
 			"MinSpawnCount": 8,
 			"Movement": {
 				"AlignDirectionSpeed": 1.1,
@@ -9021,17 +8735,9 @@
 				"Var": "DifficultyRating_Bulk"
 			},
 			"MaxSpawnCount": 1,
-			"MinSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},			
+			"MinSpawnCount": 1,			
 			"Rarity": 20,
-			"Resistances": {
-				"DamageMultiplier": {
-					"Var": "Bulk2ndPhase_Resistance"
-				},				
+			"Resistances": {				
 				"ColdDamageMultiplier": {
 					"Var": "Resistance_Cold"
 				},
@@ -9062,10 +8768,7 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
-			},			
+			},		
 			"SpawnAmountModifier": 0.5
 		},		
 		"XED_Spider_ExploderTank_Rockpox": {
@@ -9086,17 +8789,9 @@
 			"DisplayName": "Rockpox Bulk",
 			"MaxSpawnCount": 1,
 			"MinSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},
 			"Projectile": "PRJ_Rockpox_BReeder_WormVomit",
 			"Rarity": 20,
-			"Resistances": {
-				"DamageMultiplier": {
-					"Var": "Bulk2ndPhase_Resistance"
-				},				
+			"Resistances": {				
 				"ColdDamageMultiplier": {
 					"Var": "Resistance_Cold"
 				},
@@ -9127,9 +8822,6 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
 			},			
 			"SpawnAmountModifier": 0.5
 		},		
@@ -9153,17 +8845,9 @@
 				"Var": "DifficultyRating_Bulk"
 			},
 			"MaxSpawnCount": 1,
-			"MinSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},			
+			"MinSpawnCount": 1,			
 			"Rarity": 20,
-			"Resistances": {
-				"DamageMultiplier": {
-					"Var": "Bulk2ndPhase_Resistance"
-				},				
+			"Resistances": {			
 				"ColdDamageMultiplier": {
 					"Var": "Resistance_Cold"
 				},
@@ -9194,9 +8878,6 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
 			},			
 			"SpawnAmountModifier": 0.5,
 			"Temperature": {
@@ -9242,12 +8923,7 @@
 				"M_NeonSign_Blinking_Red_01"
 			],
 			"MaxSpawnCount": 1,
-			"MinSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},			
+			"MinSpawnCount": 1,			
 			"Rarity": 20,
 			"Resistances": {
 				"ColdDamageMultiplier": {
@@ -9280,9 +8956,6 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
 			},			
 			"SpawnAmountModifier": 0.5,			
 			"Spawner": {
@@ -9331,11 +9004,6 @@
 			],
 			"MaxSpawnCount": 1,
 			"MinSpawnCount": 1,			
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},			
 			"Rarity": 20,
 			"Resistances": {
 				"ColdDamageMultiplier": {
@@ -9368,9 +9036,6 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
 			},			
 			"SpawnAmountModifier": 0.5
 		},
@@ -9459,12 +9124,7 @@
 				"M_Spider_Lobber_GlowBubbles"
 			],
 			"MaxSpawnCount": 1,
-			"MinSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},			
+			"MinSpawnCount": 1,			
 			"Projectile": "PRJ_ExploderTankClusterBomb_Fire",
 			"Rarity": 20,
 			"Resistances": {
@@ -9498,9 +9158,6 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
 			},			
 			"SpawnAmountModifier": 0.5,
 			"Temperature": {
@@ -9682,12 +9339,7 @@
 				"M_DropPod_RampLightsNotBlinking"
 			],
 			"MaxSpawnCount": 1,
-			"MinSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},			
+			"MinSpawnCount": 1,		
 			"Projectile": "PRJ_Nukebomber_Bomb",
 			"Rarity": 20,
 			"Resistances": {
@@ -9721,9 +9373,6 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
 			},			
 			"SpawnAmountModifier": 0.5
 		},
@@ -9745,11 +9394,6 @@
 			},
 			"MaxSpawnCount": 1,
 			"MinSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},
 			"Rarity": 15,
 			"Resistances": {
 				"ColdDamageMultiplier": {
@@ -9782,21 +9426,11 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
-			},			
-			"SpawnAmountModifier": 0.5,
-			"Spawner": {
-				"ED": "ED_Bomber_Invisible",
-				"Interval": 0,
-				"OnDeathCount": 20,
-				"MaxSpawns": 20,
-				"OnDeathKillSpawns": true
-			}
+			},		
+			"SpawnAmountModifier": 0.5
 		},
 		"ED_Spider_ExploderTank_MotherOfThousands": {
-			"Base": "ED_Spider_ExploderTank",
+			"Base": "ED_Biomes_Spider_ExploderTank_Mother",
 			"CanBeUsedForConstantPressure": false,
 			"CanBeUsedInEncounters": false,
 			"DisplayName": "Mother of Thousands",
@@ -9804,43 +9438,10 @@
 				"Var": "DifficultyRating_Bulk"
 			},
 			"IsBossFight": true,
-			"Materials": {
-				"Mutate": "ByBiome",
-				"Default": [],
-				"AzureWeald": [
-					"M_Biome_AzureWeald_Flower_OrkidGreen",
-					"M_Spider_Tank_Body_Infected",
-					"M_Biome_AzureWeald_Flower_BigEgg_Light",
-					"M_Biome_AzureWeald_Flower_BigEgg_Light",
-					"M_Biome_AzureWeald_Flower_BigEgg_Light"
-				],
-				"FungusBogs": [
-					"M_Plague_Tendrils",
-					"M_Plague_Tendrils",
-					"M_Hydra_Weed_Heart_Body",
-					"M_Hydra_Weed_Heart_Body",
-					"M_Hydra_Weed_Heart_Body"
-				],
-				"HollowBough": [
-					"M_Canteen_Leather_1",
-					"M_RedVineFlower_01",
-					"M_Flier_BomberGoo_BombSacks",
-					"M_Flier_BomberGoo_BombSacks",
-					"M_Flier_BomberGoo_BombSacks"
-				]
-			},
 			"MaxSpawnCount": 1,
 			"MinSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},
 			"Rarity": 20,
 			"Resistances": {
-				"DamageMultiplier": {
-					"Var": "Bulk2ndPhase_Resistance"
-				},
 				"ColdDamageMultiplier": {
 					"Var": "Resistance_Cold"
 				},
@@ -9871,9 +9472,6 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
 			},
 			"SpawnAmountModifier": 0.5			
 		},
@@ -9959,14 +9557,6 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Spawner": {
-				"ED": "ED_Bomber_Invisible",
-				"IntervalSpawnCount": 0,
-				"Interval": 5,
-				"OnDeathCount": 5,
-				"MaxSpawns": 5,
-				"OnDeathKillSpawns": true
 			}
 		},
 		"ED_Spider_ExploderTank_Ice": {
@@ -9981,11 +9571,6 @@
 				"M_Flier_BomberIce_BombSacks"
 			],
 			"MaxSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},
 			"Rarity": 20,
 			"Resistances": {
 				"ColdDamageMultiplier": {
@@ -10018,9 +9603,6 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
 			},			
 			"SpawnAmountModifier": 0.5,
 			"Temperature": {
@@ -10567,11 +10149,7 @@
 			"DifficultyRating": {
 				"Var": "DifficultyRating_Bulk"
 			},
-			"Direct": {
-				"Float:CarveDiameter": 2000,
-				"Float:DamageDeathExplosion.DamageRadius": 1000
-			},
-			"DisplayName": "Mother of all Rage",
+			"DisplayName": "Rage-o-nator",
 			"IsBossFight": true,
 			"Materials": {
 				"Mutate": "IfFloat",
@@ -10751,12 +10329,7 @@
 				"Var": "DifficultyRating_Bulk"
 			},
 			"MaxSpawnCount": 1,
-			"MinSpawnCount": 1,
-			"Movement": {
-				"MaxPawnSpeed": {
-					"Var": "Bulk2ndPhase_Movement"
-				}
-			},			
+			"MinSpawnCount": 1,			
 			"Rarity": 20,
 			"Resistances": {
 				"ColdDamageMultiplier": {
@@ -10789,9 +10362,6 @@
 				"RadiationDamageMultiplier": {
 					"Var": "Resistance_Radiation"
 				}
-			},
-			"Scale": {
-				"Var": "Bulk2ndPhase_Scale"
 			},			
 			"SpawnAmountModifier": 0.5
 		},
@@ -11601,56 +11171,6 @@
 				}
 			}
 		},		
-		"ED_Spider_RapidShooter_PlasmaCarbine": {
-			"AttackDamageMultiplier": 0.045,
-			"Base": "ED_Spider_RapidShooter",
-			"CanBeUsedForConstantPressure": true,
-			"CanBeUsedInEncounters": false,
-			"DifficultyRating": 95,
-			"DisplayName": "Plasma Menace",
-			"Materials": [
-				"M_Spider_Grunt_Body_Radioactive",
-				"M_Spider_Grunt_Armor_Radioactive",
-				"M_Hydra_Weed_Heart_Body",
-				"M_Hydra_Weed_Heart_Body"
-			],
-			"MaxSpawnCount": 1,
-			"Projectile": "PRJ_PlasmaCarbineShot_Big",
-			"Rarity": 10,
-			"Resistances": {
-				"ColdDamageMultiplier": {
-					"Var": "Resistance_Cold"
-				},
-				"CorrosiveDamageMultiplier": {
-					"Var": "Resistance_Corrosive"
-				},
-				"ElectricDamageMultiplier": {
-					"Var": "Resistance_Electric"
-				},
-				"ExplosionDamageMultiplier": {
-					"Var": "Resistance_Explosion"
-				},
-				"FireDamageMultiplier": {
-					"Var": "Resistance_Fire"
-				},
-				"KineticDamageMultiplier": {
-					"Var": "Resistance_Kinetic"
-				},
-				"PhysicalDamageMultiplier": {
-					"Var": "Resistance_Physical"
-				},
-				"PiercingDamageMultiplier": {
-					"Var": "Resistance_Piercing"
-				},
-				"PoisonDamageMultiplier": {
-					"Var": "Resistance_Poison"
-				},
-				"RadiationDamageMultiplier": {
-					"Var": "Resistance_Radiation"
-				}
-			},
-			"SpawnAmountModifier": 0.5
-		},
 		"ED_Spider_RapidShooter_WebSpitter": {
 			"AttackDamageMultiplier": 0.4,
 			"Base": "ED_Spider_RapidShooter",
@@ -13721,11 +13241,10 @@
 				}
 			}
 		},		
-		"ED_Spider_Tank_Electro": {
-			"Base": "ED_Spider_Tank_cyan",
+		"ED_Biomes_Spider_Tank_Electric": {
 			"CanBeUsedInEncounters": true,
 			"CustomVeterans": {
-				"ED_Spider_Tank_Electro": {
+				"ED_Biomes_Spider_Tank_Electric": {
 					"Var": "CustomVeterans_Tank"
 				},				
 				"ED_Spider_ShieldTank": {
@@ -16296,7 +15815,7 @@
 						"ED_Spider_Buffer",
 						"ED_Spider_Shooter_Amber_Electro",
 						"ED_Spider_Stinger",
-						"ED_Spider_Tank_Electro",
+						"ED_Biomes_Spider_Tank_Electric",
 						"ED_Spider_Tank_Amber_Mini",
 						"ED_Spider_Exploder_Electrical",
 						"ED_Woodlouse_Electric",
@@ -16311,7 +15830,7 @@
 						"ED_Spider_Exploder_Electrical",						
 						"ED_Spider_Shooter_Cactus",
 						"ED_Spider_Stinger",
-						"ED_Spider_Tank_Electro",
+						"ED_Biomes_Spider_Tank_Electric",
 						"ED_Shark_Small",
 						"ED_Woodlouse_Electric",
 						"ED_Jelly_Swarmer",
@@ -16501,8 +16020,8 @@
 					"Mutate": "TriggerTimer",
 					"N": {
 						"Mutate": "Random",
-						"Min": 180,
-						"Max": 900
+						"Min": 300,
+						"Max": 2700
 					}
 				},
 				"DeepScan": {
@@ -16515,8 +16034,8 @@
 						"Mutate": "TriggerTimer",
 						"N": {
 							"Mutate": "Random",
-							"Min": 180,
-							"Max": 900
+							"Min": 300,
+							"Max": 2700
 						}
 					}
 				},
@@ -16529,8 +16048,8 @@
 						"Mutate": "TriggerTimer",
 						"N": {
 							"Mutate": "Random",
-							"Min": 180,
-							"Max": 900
+							"Min": 300,
+							"Max": 2700
 						}
 					},
 					"Uplink": false,
@@ -16538,32 +16057,16 @@
 				}
 			},
 			"Enemies": [
-				"ED_Crawler_Spawner"
+				"ED_Biomes_CoreContact"
 			],
-			"Interval": {
-				"Mutate": "Sequence",
-				"Sequence": [
-					300,
-					450,
-					600,
-					750,
-					900,
-					1050,
-					1200
-				],
-				"ShuffleOnce": true
-			},
+			"Interval": 0,
 			"Difficulty": 15,
 			"Distance": {
 				"Mutate": "Multiply",
 				"A": {
-					"Mutate": "ByPlayerCount",
-					"Values": [
-						600,
-						800,
-						1100,
-						1400
-					]
+					"Mutate": "Random",
+					"Min": 1200,
+					"Max": 2200
 				},
 				"B": {
 					"Mutate": "IfFloat",
@@ -16576,39 +16079,6 @@
 				}
 			},
 			"Locations": 1,
-			"SpawnOnEnable": true
-		},
-		{
-			"Name": "Heart Stone Extra Flying Rocks",
-			"Enabled": {
-				"Mutate": "ByMissionType",
-				"Default": false,
-				"Escort": {
-					"Mutate": "ByEscortPhase",
-					"Default": false,
-					"FinalEventC": true,
-					"FinalEventD": true
-				}
-			},
-			"Enemies": [
-				"ED_FlyingSmartRock"
-			],
-			"Interval": {
-				"Mutate": "Random",
-				"Min": 20,
-				"Max": 40
-			},
-			"Difficulty": {
-				"Mutate": "Random",
-				"Min": 4,
-				"Max": 8
-			},
-			"Distance": {
-				"Mutate": "Random",
-				"Min": 2500,
-				"Max": 5000
-			},
-			"Locations": 3,
 			"SpawnOnEnable": true
 		},
 		{
@@ -17621,29 +17091,6 @@
 			"Type": "Developer"			
 		},		
 		{
-			"Message": {
-				"Mutate": "RandomChoice",
-				"Choices": [
-					"A Core Stone fragment materialized! Break it ASAP!",
-					"That glowing rock is trouble - Smash it!",
-					"Core Stone detected - Prioritize target!",
-					"That's a Core Stone! Destroy it or more and more beasts are coming through!",
-					"Core Stone! Don't look directly into it!",
-					"Core Stone's out! Hit it hard, miners!"
-				]
-			},
-			"Send": {
-				"Mutate": "TriggerOnChange",
-				"RiseOnly": true,
-				"Value": {
-					"Mutate": "EnemyCount",
-					"ED": "ED_Crawler_Spawner"
-				}
-			},
-			"Sender": "Mission Control",
-			"Type": "Delux"
-		},
-		{
 			"Message": "!!! Resupply Available !!!",
 			"Sender": "Mission Control",
 			"Type": "Delux",
@@ -17731,58 +17178,7 @@
 				}				
 			}
 		}
-	],	
-	"SoundCues": [
-		{
-			"Play": {
-				"Mutate": "TriggerOnChange",
-				"RiseOnly": true,
-				"Value": {
-					"Mutate": "EnemyCount",
-					"ED": "ED_Crawler_Spawner"
-				}
-			},
-			"Cue": "/Game/Audio/BXE/SFX/Environment/CoreRift_Appear_Cue.CoreRift_Appear_Cue"
-		},		
-		{
-			"Play": {
-				"Mutate": "TriggerDelay",
-				"N": 0.5,
-				"In": {
-					"Mutate": "TriggerOnChange",
-					"FallOnly": true,
-					"Value": {
-						"Mutate": "EnemyCount",
-						"ED": "ED_Crawler_Spawner"
-					}
-				}
-			},
-			"Cue": "/Game/Audio/BXE/SFX/Environment/RiftGem_Death_Cue.RiftGem_Death_Cue"
-		},
-		{
-			"Play": {
-				"Mutate": "TriggerDelay",
-				"N": 3,
-				"In": {
-					"Mutate": "TriggerOnChange",
-					"RiseOnly": true,
-					"Value": {
-						"Mutate": "EnemyCount",
-						"ED": "ED_Crawler_Spawner"
-					}
-				}
-			},
-			"Cue": {
-				"Mutate": "RandomChoice",
-				"Choices": [
-					"/Game/Audio/Characters/Voices/Dwarves/Dwarf_01/DwarfSpeakApril2024_Season05_/CoreStone_Free_CoreStoneFight_01_Cue.CoreStone_Free_CoreStoneFight_01_Cue",
-					"/Game/Audio/Characters/Voices/Dwarves/Dwarf_01/DwarfSpeakApril2024_Season05_/CoreStone_Free_CoreStoneFight_02_Cue.CoreStone_Free_CoreStoneFight_02_Cue",
-					"/Game/Audio/Characters/Voices/Dwarves/Dwarf_01/DwarfSpeakApril2024_Season05_/CoreStone_Free_CoreStoneFight_03_Cue.CoreStone_Free_CoreStoneFight_03_Cue",
-					"/Game/Audio/Characters/Voices/Dwarves/Dwarf_01/DwarfSpeakApril2024_Season05_/CoreStone_Free_CoreStoneFight_04_Cue.CoreStone_Free_CoreStoneFight_04_Cue"
-				]
-			}
-		}		
-	],	
+	],
 	"Warnings": {
 		"Banned": [
 			"WRN_BulletHell",

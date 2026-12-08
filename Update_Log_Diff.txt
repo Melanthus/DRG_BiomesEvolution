@@ -66,3 +66,9 @@ Update [154]:
 	-> adjusted spawn spread, health and timer
 - removed 2nd Phase from bulks
 - increased DMG Multiplier on arba dreads: 5 -> 8
+
+Update [155]:
+
+- added Spider Shooter Variant to Magma Core
+- adjusted Core Contact's max spawn trigger time [15 min to 40 min]
+- added custom Instable Bulks

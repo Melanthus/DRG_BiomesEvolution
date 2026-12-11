@@ -1,6 +1,7 @@
 --- Enemies ---
 
 Macteras:
+
 	ED_Biomes_Mactera_Shooter_Electric
 	ED_Biomes_Mactera_Shooter_HeavyVeteran_Electric
 	ED_Biomes_Mactera_Tripleshooter_Electric
@@ -24,19 +25,29 @@ Macteras:
 	ED_Biomes_Mactera_Shooter_Ghost
 
 Bomber:
+
 	ED_Biomes_Bomber_Electric
 	ED_Biomes_Bomber_Fire
 	ED_Biomes_Bomber_Void
 
+Spider Shooter:
+
+	ED_Biomes_Spider_Shooter_Fire
+	ED_Biomes_Spider_Shooter_Ice
+	ED_Biomes_Spider_Shooter_Poison
+
 Praetorian:
+
 	ED_Biomes_Spider_Tank_Electric
 
 Bulk Detonator:
+
 	ED_Biomes_Spider_ExploderTank_Slime		
-	ED_Biomes_Spider_ExploderTank_Mother		[WIP]
-	ENE_Biomes_Spider_ExploderTank_EliteNoCarve
+	ED_Biomes_Spider_ExploderTank_Mother
+	ED_Biomes_Spider_ExploderTank_Instable
 
 Menace:
+
 	ED_Biomes_Spider_RapidShooter_Electric
 	ED_Biomes_Spider_RapidShooter_Fire
 	ED_Biomes_Spider_RapidShooter_Ice
@@ -44,16 +55,19 @@ Menace:
 	ED_Biomes_Spider_RapidShooter_Void
 
 Shellback:
-	ED_Biomes_Woodlouse_Electric			[WIP]
-	ED_Biomes_Woodlouse_Fire			[WIP]
-	ED_Biomes_Woodlouse_Ice				[WIP]
-	ED_Biomes_Woodlouse_Poison			[WIP]
-	ED_Biomes_Woodlouse_Void			[WIP]
+
+	ED_Biomes_Woodlouse_Electric			[Not Working]
+	ED_Biomes_Woodlouse_Fire			[Not Working]
+	ED_Biomes_Woodlouse_Ice				[Not Working]
+	ED_Biomes_Woodlouse_Poison			[Not Working]
+	ED_Biomes_Woodlouse_Void			[Not Working]
 
 Warden:
+
 	ED_Biomes_Spider_Buffer_Fire			[WIP]
 
 Korlok:
+
 	ED_Biomes_Sprout_Electric			
 	ED_Biomes_Sprout_Fire				
 	ED_Biomes_Sprout_Ice				
@@ -66,6 +80,7 @@ Barrage Infector:
 	ED_Biomes_BarrageInfector_Skull			[WIP]
 
 Spitballer:
+
 	ED_Biomes_ShootingPlant_Electric
 	ED_Biomes_ShootingPlant_Fire
 	ED_Biomes_ShootingPlant_Ice
@@ -75,6 +90,7 @@ Spitballer:
 	ED_Biomes_ShootingPlant_Void
 
 Bramble:
+
 	ED_Biomes_TentaclePlant_Fire
 	ED_Biomes_TentaclePlant_Ice
 	ED_Biomes_TentaclePlant_Laser
@@ -82,6 +98,7 @@ Bramble:
 --- Projectiles ---
 
 Macteras:
+
 	PRJ_Biomes_Mactera_Shooter_Electric
 	PRJ_Biomes_Mactera_Tripleshooter_Electric
 
@@ -100,11 +117,19 @@ Macteras:
 	PRJ_Biomes_Mactera_Shooter_Ghost
 
 Bomber:
+
 	PRJ_Biomes_Bomber_Electric
 	PRJ_Biomes_Bomber_Fire
 	PRJ_Biomes_Bomber_Void
 
+Spider Shooter:
+
+	PRJ_Biomes_Spider_Shooter_Fire
+	PRJ_Biomes_Spider_Shooter_Ice
+	PRJ_Biomes_Spider_Shooter_Poison
+
 Menace:
+
 	PRJ_Biomes_Spider_RapidShooter_Electric
 	PRJ_Biomes_Spider_RapidShooter_Fire
 	PRJ_Biomes_Spider_RapidShooter_Ice
@@ -112,6 +137,7 @@ Menace:
 	PRJ_Biomes_Spider_RapidShooter_Void
 
 Shellback:
+
 	PRJ_Biomes_Woodlouse_Electric
 	PRJ_Biomes_Woodlouse_Fire
 	PRJ_Biomes_Woodlouse_Ice
@@ -119,6 +145,7 @@ Shellback:
 	PRJ_Biomes_Woodlouse_Void
 
 Korlok:
+
 	PRJ_Biomes_Sprout_Electric
 	PRJ_Biomes_Sprout_Fire
 	PRJ_Biomes_Sprout_Ice
@@ -126,10 +153,12 @@ Korlok:
 	PRJ_Biomes_Sprout_Rock
 
 Barrage Infector:
+
 	PRJ_Biomes_BarrageInfector_Fire
 	PRJ_Biomes_BarrageInfector_Skull
 
 Spitballer:
+
 	PRJ_Biomes_ShootingPlant_Electric
 	PRJ_Biomes_ShootingPlant_Fire
 	PRJ_Biomes_ShootingPlant_Ice
